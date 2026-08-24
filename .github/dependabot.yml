@@ -1,0 +1,12 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # One grouped PR for all Python updates — the review surface Licence to Patch
+    # triages: several bumps at once, one of which may be an unsafe change.
+    groups:
+      python-deps:
+        patterns:
+          - "*"
